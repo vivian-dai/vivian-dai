@@ -135,11 +135,11 @@ People are put here in order of response time to my asking for consent to adding
 
 ### Github Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#39191](https://github.com/yugabyte/yugabyte-db/pull/39191#issuecomment-7294112090) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
-2. 💪 Opened PR [#39337](https://github.com/yugabyte/yugabyte-db/pull/39337) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
-3. 💪 Opened PR [#39336](https://github.com/yugabyte/yugabyte-db/pull/39336) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
-4. 💪 Opened PR [#39322](https://github.com/yugabyte/yugabyte-db/pull/39322) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
-5. 💪 Opened PR [#39321](https://github.com/yugabyte/yugabyte-db/pull/39321) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
+1. 🗣 Commented on [#12362](https://github.com/yugabyte/yugabyte-db/issues/12362#issuecomment-7326784423) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
+2. 🔒 Closed issue [#12362](https://github.com/yugabyte/yugabyte-db/issues/12362) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
+3. 🗣 Commented on [#33874](https://github.com/yugabyte/yugabyte-db/issues/33874#issuecomment-7326749176) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
+4. 🔒 Closed issue [#33874](https://github.com/yugabyte/yugabyte-db/issues/33874) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
+5. 🔒 Closed issue [#33691](https://github.com/yugabyte/yugabyte-db/issues/33691) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
 <!--END_SECTION:activity-->
 
 ### Blog Updates
