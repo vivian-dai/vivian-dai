@@ -135,11 +135,11 @@ People are put here in order of response time to my asking for consent to adding
 
 ### Github Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#40159](https://github.com/yugabyte/yugabyte-db/pull/40159) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
-2. ℹ️ Labeled issue [#40378](https://github.com/yugabyte/yugabyte-db/issues/40378) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
-3. ℹ️ Labeled issue [#40378](https://github.com/yugabyte/yugabyte-db/issues/40378) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
+1. 💪 Opened PR [#1](https://github.com/vivian-dai/yugabyte-db/pull/1) in [vivian-dai/yugabyte-db](https://github.com/vivian-dai/yugabyte-db)
+2. 💪 Opened PR [#40737](https://github.com/yugabyte/yugabyte-db/pull/40737) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
+3. 🎉 Merged PR [#40159](https://github.com/yugabyte/yugabyte-db/pull/40159) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
 4. ℹ️ Labeled issue [#40378](https://github.com/yugabyte/yugabyte-db/issues/40378) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
-5. ❗ Opened issue [#40378](https://github.com/yugabyte/yugabyte-db/issues/40378) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
+5. ℹ️ Labeled issue [#40378](https://github.com/yugabyte/yugabyte-db/issues/40378) in [yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
 <!--END_SECTION:activity-->
 
 ### Blog Updates
